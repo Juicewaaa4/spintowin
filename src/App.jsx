@@ -169,6 +169,9 @@ function LoginScreen({ onLoginSuccess }) {
           </button>
         </form>
       </div>
+      <div className="developed-by">
+        Developed by: Lloyd Joshua De Lara
+      </div>
     </div>
   );
 }
